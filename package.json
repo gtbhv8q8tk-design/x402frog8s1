@@ -1,0 +1,14 @@
+{
+  "name": "x402frog8s-vercel",
+  "version": "1.0.0",
+  "description": "x402frog8s Vercel serverless API (x402 mint endpoints)",
+  "main": "api/mint.js",
+  "scripts": {
+    "start": "node api/mint.js"
+  },
+  "dependencies": {
+    "ethers": "^5.7.2",
+    "node-fetch": "^2.6.7",
+    "dotenv": "^16.0.3"
+  }
+}
